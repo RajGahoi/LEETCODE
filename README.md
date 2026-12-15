@@ -126,6 +126,7 @@ Current Status:
 | [0050-powx-n](https://github.com/RajGahoi/LEETCODE/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/RajGahoi/LEETCODE/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/RajGahoi/LEETCODE/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/RajGahoi/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/RajGahoi/LEETCODE/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/RajGahoi/LEETCODE/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/RajGahoi/LEETCODE/tree/master/0292-nim-game) |
@@ -294,6 +295,7 @@ Current Status:
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/RajGahoi/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0486-predict-the-winner](https://github.com/RajGahoi/LEETCODE/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/RajGahoi/LEETCODE/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/RajGahoi/LEETCODE/tree/master/0877-stone-game) |
@@ -306,6 +308,7 @@ Current Status:
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/RajGahoi/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/RajGahoi/LEETCODE/tree/master/0509-fibonacci-number) |
 ## Bit Manipulation
 |  |
